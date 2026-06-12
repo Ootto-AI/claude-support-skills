@@ -1,0 +1,33 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ootto-support-skills",
+  "owner": {
+    "name": "Ootto",
+    "url": "https://www.ootto.ai"
+  },
+  "metadata": {
+    "description": "Free Claude skills for customer support — draft replies in your voice, respond to reviews, de-escalate complaints, and flag at-risk accounts. By Ootto, the AI autopilot for small business."
+  },
+  "plugins": [
+    {
+      "name": "claude-support-skills",
+      "source": "./",
+      "description": "4 free, copy-paste Claude skills for customer support: reply drafts, review responses, complaint de-escalation, and account health checks.",
+      "author": {
+        "name": "Ootto",
+        "url": "https://www.ootto.ai"
+      },
+      "category": "support",
+      "homepage": "https://www.ootto.ai",
+      "keywords": [
+        "customer-support",
+        "reviews",
+        "help-desk",
+        "customer-service",
+        "claude-skills",
+        "small-business",
+        "ootto"
+      ]
+    }
+  ]
+}

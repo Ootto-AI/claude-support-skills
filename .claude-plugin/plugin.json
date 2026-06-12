@@ -1,0 +1,22 @@
+{
+  "name": "claude-support-skills",
+  "version": "1.0.0",
+  "description": "4 free, copy-paste Claude skills for customer support — draft replies in your voice, respond to reviews, de-escalate complaints, and flag at-risk accounts. By Ootto.",
+  "author": {
+    "name": "Ootto",
+    "url": "https://www.ootto.ai"
+  },
+  "license": "MIT",
+  "homepage": "https://www.ootto.ai",
+  "repository": "https://github.com/Ootto-AI/claude-support-skills",
+  "category": "support",
+  "keywords": [
+    "customer-support",
+    "reviews",
+    "help-desk",
+    "customer-service",
+    "claude-skills",
+    "small-business",
+    "ootto"
+  ]
+}
